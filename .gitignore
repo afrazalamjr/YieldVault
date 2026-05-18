@@ -1,0 +1,12 @@
+node_modules/
+cache/
+artifacts/
+out/
+broadcast/
+lib/forge-std/
+.env
+dist/
+frontend/node_modules/
+frontend/dist/
+coverage/
+lcov.info
